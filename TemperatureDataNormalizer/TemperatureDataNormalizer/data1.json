@@ -1,0 +1,12 @@
+[
+  {
+    "deviceId": "abc123",
+    "timeStamp": "2022-11-01T10:00:00Z",
+    "temp": 25.3
+  },
+  {
+    "deviceId": "abc123",
+    "timeStamp": "2022-11-01T10:01:00Z",
+    "temp": 25.5
+  }
+]

@@ -1,0 +1,22 @@
+[
+    {
+        "device_id": "abc123",
+        "timestamp": 1667296800000,
+        "temperature": 25.3
+    },
+    {
+        "device_id": "abc123",
+        "timestamp": 1667296860000,
+        "temperature": 25.5
+    },
+    {
+        "device_id": "xyz987",
+        "timestamp": 1667296800000,
+        "temperature": 26.1
+    },
+    {
+        "device_id": "xyz987",
+        "timestamp": 1667296860000,
+        "temperature": 26.4
+    }
+]
